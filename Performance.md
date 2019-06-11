@@ -4,6 +4,7 @@ Timings below timings are to generate 100x 64x64x64 (~26.2M) points of noise on 
 - Compiler: Visual Studio 2017 x64
 
 HastyNoise
+
 |  Noise Type | AVX512 |  AVX2  | SSE4.1 |  SSE2  |    None   |
 |-------------|--------|--------|--------|--------|-----------|
 | White Noise |        |    9ms |   18ms |   21ms |      48ms |
