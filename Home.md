@@ -1,7 +1,7 @@
 # Welcome to the HastyNoise wiki!
 
 ## Compiling:
-HastyNoise uses [cmake](https://cmake.org/) and [hunter](https://github.com/ruslo/hunter) (cmake package handler) for compilation. HastyNoise is also a package in hunter so if you are already using cmake/hunter adding HastyNoise to your application is as simple as adding the following to you CMakeLists.txt file and generating with cmake. HastyNoise will be downloadeda and compiled then linked into you application.
+HastyNoise uses [cmake](https://cmake.org/) and [hunter](https://github.com/ruslo/hunter) (cmake package handler) for compilation. HastyNoise is also a package in hunter so if you are already using cmake/hunter adding HastyNoise to your application is as simple as adding the following to you CMakeLists.txt file and generating with cmake. HastyNoise will be downloaded and compiled then linked into you application.
 
 ```
 hunter_add_package(HastyNoise)
