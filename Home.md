@@ -17,8 +17,7 @@ If you would like to compile HastyNoise manually then you will need [cmake 3.1+]
 ### For Windows
 ```
 cmake -H. -Bbuild -G "Visual Studio 14 2015 Win64" //for MSVS 2015
-or
-cmake -H. -Bbuild -G "Visual Studio 15 2017 Win64" //for MSVS 2017
+// or cmake -H. -Bbuild -G "Visual Studio 15 2017 Win64" //for MSVS 2017
 cmake --build build
 ```
 ### Most other platforms
